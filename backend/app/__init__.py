@@ -1,0 +1,1 @@
+"""MarketMitra backend application package."""

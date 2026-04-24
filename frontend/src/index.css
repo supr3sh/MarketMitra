@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* CSS variables ported from Claude's theme.jsx tokens, adapted to shadcn HSL.
+   Dark mode is the default per the design; light mode overrides via .light. */
+@layer base {
+  :root {
+    --background: 222 13% 5%;
+    --foreground: 220 8% 95%;
+
+    --card: 222 13% 8%;
+    --card-foreground: 220 8% 95%;
+
+    --popover: 222 13% 8%;
+    --popover-foreground: 220 8% 95%;
+
+    --primary: 173 80% 40%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 222 10% 12%;
+    --secondary-foreground: 220 8% 90%;
+
+    --muted: 222 10% 12%;
+    --muted-foreground: 220 4% 56%;
+
+    --accent: 222 13% 10%;
+    --accent-foreground: 220 8% 90%;
+
+    --destructive: 0 75% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 5% 16%;
+    --input: 220 5% 16%;
+    --ring: 173 80% 40%;
+
+    --bull: 142 65% 47%;
+    --bear: 0 75% 60%;
+    --warn: 38 92% 55%;
+
+    --radius: 0.625rem;
+  }
+
+  .light {
+    --background: 220 14% 98%;
+    --foreground: 222 13% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 13% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 13% 12%;
+
+    --primary: 173 80% 36%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 14% 94%;
+    --secondary-foreground: 222 13% 18%;
+
+    --muted: 220 14% 94%;
+    --muted-foreground: 222 8% 38%;
+
+    --accent: 220 14% 96%;
+    --accent-foreground: 222 13% 18%;
+
+    --destructive: 0 75% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 86%;
+    --input: 220 13% 86%;
+    --ring: 173 80% 36%;
+
+    --bull: 142 65% 38%;
+    --bear: 0 75% 50%;
+    --warn: 30 95% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "cv11", "ss01", "ss03";
+  }
+  /* Tabular numerals for tickers / money */
+  .num {
+    @apply font-mono;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@layer utilities {
+  .shimmer {
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      hsl(var(--muted) / 0.6) 50%,
+      transparent 100%
+    );
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+  }
+}
