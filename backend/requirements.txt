@@ -20,7 +20,7 @@ email-validator==2.2.0
 fastapi-users[sqlalchemy,oauth]==13.0.0
 fastapi-users-db-sqlalchemy==6.0.1
 httpx-oauth==0.15.1
-authlib==1.3.2
+authlib==1.6.12
 itsdangerous==2.2.0
 passlib[bcrypt]==1.7.4
 bcrypt==4.0.1
