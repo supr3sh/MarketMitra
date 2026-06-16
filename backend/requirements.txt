@@ -37,7 +37,7 @@ slowapi==0.1.9
 
 # --- HTTP / async ---
 httpx==0.27.2
-aiohttp==3.10.5
+aiohttp==3.14.1
 
 # --- Scheduling ---
 apscheduler==3.10.4
